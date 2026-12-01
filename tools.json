@@ -608,6 +608,22 @@
       "description": "For the upcoming tree lightning, can tailor to any specific forecast",
       "tags": [],
       "addedBy": "jkim23403"
+    },
+    {
+      "id": "skew-t-data-plotter",
+      "name": "Skew-T Data Plotter",
+      "icon": "",
+      "url": "https://sting-jet-justin.github.io/Skew-T-Plot/",
+      "localPath": "",
+      "category": "awareness",
+      "status": "beta",
+      "owner": "",
+      "description": "A dashboard that allows for raw sounding data input to be plotted on a skew-T diagram displaying traditional analysis and indices.",
+      "tags": [
+        "soundings",
+        "observations"
+      ],
+      "addedBy": "sting-jet-justin"
     }
   ],
   "placefiles": [
