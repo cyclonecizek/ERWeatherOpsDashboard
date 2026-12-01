@@ -595,6 +595,19 @@
         "LLCC"
       ],
       "addedBy": "cyclonecizek"
+    },
+    {
+      "id": "tree-lightning-support",
+      "name": "Tree lightning support",
+      "icon": "",
+      "url": "https://jkim23403.github.io/TREE-LIGHTNING-/",
+      "localPath": "",
+      "category": "missions",
+      "status": "beta",
+      "owner": "",
+      "description": "For the upcoming tree lightning, can tailor to any specific forecast",
+      "tags": [],
+      "addedBy": "jkim23403"
     }
   ],
   "placefiles": [
