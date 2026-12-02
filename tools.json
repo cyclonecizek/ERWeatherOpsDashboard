@@ -624,6 +624,24 @@
         "observations"
       ],
       "addedBy": "sting-jet-justin"
+    },
+    {
+      "id": "nasa-pegasus-barge-briefing",
+      "name": "NASA Pegasus Barge Briefing",
+      "icon": "",
+      "url": "https://astromet.github.io/pegasus-brief-graphics/Pegasus_Barge_Brief.pptx",
+      "localPath": "",
+      "category": "briefing",
+      "status": "beta",
+      "owner": "",
+      "description": "Upon uploading a route, the briefing will autoupdate slides and devise a text forecast for the journey including winds, weather, and seas.",
+      "tags": [
+        "Pegasus",
+        "Boat",
+        "Boat People",
+        "NASA"
+      ],
+      "addedBy": "Astromet"
     }
   ],
   "placefiles": [
