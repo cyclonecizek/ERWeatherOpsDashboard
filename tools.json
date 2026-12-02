@@ -395,11 +395,11 @@
       "category": "briefing",
       "status": "beta",
       "owner": "",
-      "description": "Downloadable PowerPoint for the NASA/KSC morning briefing with 39 commonly referenced graphics filled in automatically. You still add the Today’s Tidbits bullets, the KSC observational data from WXR Forecaster and the RAOB sounding.",
+      "description": "Downloadable PowerPoint for the NASA/KSC morning briefing with 43 commonly referenced graphics filled in automatically, including the prior 24 hour KSC observations & KXMR sounding (after 7:30am local). You still add the Today’s Tidbits bullets to show your creativity.",
       "tags": [
         "KSC",
         "NASA",
-        "morning brief",
+        "Morning Brief",
         "PowerPoint"
       ],
       "addedBy": "cyclonecizek"
