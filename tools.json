@@ -642,6 +642,19 @@
         "NASA"
       ],
       "addedBy": "Astromet"
+    },
+    {
+      "id": "wxr-wwa-metrics",
+      "name": "WXR WWA Metrics",
+      "icon": "",
+      "url": "https://ehrospacewx.github.io/WXR-WWA_Metrics/",
+      "localPath": "",
+      "category": "research",
+      "status": "development",
+      "owner": "",
+      "description": "WXR yearly WWA Metrics for various warning types.",
+      "tags": [],
+      "addedBy": "nluchetti1"
     }
   ],
   "placefiles": [
