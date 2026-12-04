@@ -75,7 +75,7 @@
       "id": "45ws-ops-dashboard",
       "name": "WXR Situational Awareness Dashboard",
       "icon": "🌩️",
-      "url": "https://hurricanehannah23.github.io/45wsdashboard/",
+      "url": "https://afspc.github.io/45ws-WXR-SA-Dashboard/",
       "category": "awareness",
       "status": "beta",
       "owner": "",
@@ -86,7 +86,8 @@
         "wind towers",
         "field mills",
         "alerts"
-      ]
+      ],
+      "localPath": ""
     },
     {
       "id": "tpw-loop",
