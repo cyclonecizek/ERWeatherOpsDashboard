@@ -656,6 +656,19 @@
       "description": "WXR yearly WWA Metrics for various warning types.",
       "tags": [],
       "addedBy": "nluchetti1"
+    },
+    {
+      "id": "customer-wind-temp-viewer-for-we",
+      "name": "Customer Wind/Temp Viewer for Website",
+      "icon": "",
+      "url": "https://afspc.github.io/45ws-Customer-SA-Dashboard-Public/",
+      "localPath": "",
+      "category": "awareness",
+      "status": "beta",
+      "owner": "",
+      "description": "Allows customers to pull own wind and temperature data to limit phone calls",
+      "tags": [],
+      "addedBy": "hannahgoodson"
     }
   ],
   "placefiles": [
