@@ -599,14 +599,14 @@
     },
     {
       "id": "tree-lightning-support",
-      "name": "Tree lightning support",
+      "name": "10- Miler",
       "icon": "",
-      "url": "https://jkim23403.github.io/TREE-LIGHTNING-/",
+      "url": "https://jkim23403.github.io/Ten-Miler/",
       "localPath": "",
       "category": "missions",
       "status": "beta",
       "owner": "",
-      "description": "For the upcoming tree lightning, can tailor to any specific forecast",
+      "description": "For the upcoming 10 miler, can tailor to any specific forecast",
       "tags": [],
       "addedBy": "jkim23403"
     },
