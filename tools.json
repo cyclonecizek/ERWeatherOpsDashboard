@@ -362,13 +362,14 @@
       "id": "metcon",
       "name": "METCON",
       "icon": "",
-      "url": "https://hurricanehannah23.github.io/METCON_45WS/",
+      "url": "https://ehrospacewx.github.io/METCON/",
       "category": "awareness",
       "status": "development",
       "owner": "",
       "description": "Automatically pulls in data/tools needed to deliver METCON",
       "tags": [],
-      "addedBy": "hurricanehannah23"
+      "addedBy": "hurricanehannah23",
+      "localPath": ""
     },
     {
       "id": "burn-forecast",
