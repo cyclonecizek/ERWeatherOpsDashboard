@@ -670,6 +670,19 @@
       "description": "Allows customers to pull own wind and temperature data to limit phone calls",
       "tags": [],
       "addedBy": "hannahgoodson"
+    },
+    {
+      "id": "east-central-florida-severe-weat",
+      "name": "East Central Florida Severe Weather Dashboard",
+      "icon": "",
+      "url": "https://cyclonecizek.github.io/FloridaSevereWeather/",
+      "localPath": "",
+      "category": "awareness",
+      "status": "beta",
+      "owner": "",
+      "description": "",
+      "tags": [],
+      "addedBy": "cyclonecizek"
     }
   ],
   "placefiles": [
