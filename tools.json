@@ -675,13 +675,16 @@
       "id": "east-central-florida-severe-weat",
       "name": "East Central Florida Severe Weather Dashboard",
       "icon": "",
-      "url": "https://cyclonecizek.github.io/FloridaSevereWeather/",
+      "url": "https://cyclonecizek.github.io/FloridaSevereWeather-v2/",
       "localPath": "",
       "category": "awareness",
       "status": "beta",
       "owner": "",
       "description": "",
-      "tags": [],
+      "tags": [
+        "Severe Weather",
+        "SPC"
+      ],
       "addedBy": "cyclonecizek"
     }
   ],
